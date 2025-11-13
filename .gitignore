@@ -1,0 +1,48 @@
+# Node modules
+backend/node_modules/
+frontend/node_modules/
+
+
+# Environnement local
+backend/.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+.DS_Store
+dist
+dist-ssr
+coverage
+*.local
+
+/cypress/videos/
+/cypress/screenshots/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.deb
+frontend/.env
+backend/.env
+*.tsbuildinfo
+
+
+# Docker volumes
+docker/postgres-data/
+docker/mongo-data/
+
+# Sequelize auto files
+config/config.json
+
